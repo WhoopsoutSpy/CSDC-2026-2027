@@ -45,11 +45,13 @@ Below is what your drone should do during the challenge. NOTE, your drone should
 3. Calculate and move to the center of the gate
 
    3a. Scan for the QR code(s) associated with the gate
+   
    3b. Decrypt the QR code(s) and identify the legitimate one
+   
    3c. Store legitimate QR code movement commands
    
-4. Execute legitimate QR code movement commands
-5. Repeat steps 2-4 until the course is done
+5. Execute legitimate QR code movement commands
+6. Repeat steps 2-4 until the course is done
 
 The course starts at gate **0**. The **last gate** and **incorrect gates** will always contain a **land command** to end the run.
 
@@ -74,6 +76,7 @@ Test encrypted QR codes: Test 1, Test 2, Test 3
 3. Design and implement a method of finding the center of the gate, using the Apriltags or another method of your choice, through the Tello EDU's camera.
 4. Design and implement a method of finding, decrypting, and selecting the legitimate QR code given a gate number using the Tello EDU's camera
 5. Merge gate and QR code functionalities into a unified script
+
    5a. Recommended to test without flying first and then add flying
 
 ---

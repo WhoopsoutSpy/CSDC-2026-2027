@@ -43,9 +43,11 @@ Below is what your drone should do during the challenge. NOTE, your drone should
 1. Takeoff
 2. Look for next Apriltag (or otherwise identify the next gate)
 3. Calculate and move to the center of the gate
+
    3a. Scan for the QR code(s) associated with the gate
    3b. Decrypt the QR code(s) and identify the legitimate one
    3c. Store legitimate QR code movement commands
+   
 4. Execute legitimate QR code movement commands
 5. Repeat steps 2-4 until the course is done
 
